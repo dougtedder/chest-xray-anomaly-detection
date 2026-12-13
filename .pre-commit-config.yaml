@@ -1,0 +1,8 @@
+repos:
+  - repo: https://github.com/kynan/nbstripout
+    rev: 0.8.1
+    hooks:
+      - id: nbstripout
+        name: strip Jupyter notebook output
+        types: [jupyter]
+        files: \.ipynb$

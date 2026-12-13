@@ -1,0 +1,78 @@
+# -------------------------
+# Python bytecode / cache
+# -------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pytest_cache/
+*.ruff_cache/
+
+# Jupyter notebook temp dirs
+.ipynb_checkpoints/
+
+# VS Code / editor stuff
+.vscode/
+*.code-workspace
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# Virtual environments
+# -------------------------
+.venv/
+venv/
+env/
+*.env  
+
+# -------------------------
+# Training artifacts
+# -------------------------
+
+# Model checkpoints (saved .pt files, per-fold weights, etc.)
+checkpoints/
+checkpoints_resnet_trial/
+checkpoints_resnet_full/
+*.pt
+
+# Generated outputs: plots, OOF predictions, metrics JSON, demo_predictions CSVs, etc.
+output/
+Model Output/
+*.png
+*.json
+demo_predictions_*.csv
+oof_predictions_*.csv
+roc_by_fold_*.png
+pr_by_fold_*.png
+calibration_*.png
+confusion_*.png
+
+# Torch / CUDA intermediate junk (if any gets dumped)
+*.ckpt
+*.log
+
+# -------------------------
+# Data / large raw inputs
+# -------------------------
+# MIMIC data, image folders, local CSVs, etc.
+raw_data/*
+data/*
+Data/*
+!data/README.md
+!Data/README.md
+
+# Image paths
+mimic-cxr-jpg*/
+mimic_cxr_jpg*/
+mimic-cxr*/
+mimic_cxr*/
+
+# -------------------------
+# Packaging / build
+# -------------------------
+build/
+dist/
+*.egg-info/
+*.egg
