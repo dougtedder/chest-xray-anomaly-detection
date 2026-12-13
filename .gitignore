@@ -40,12 +40,9 @@ checkpoints_resnet_full/
 # Generated outputs: plots, OOF predictions, metrics JSON, demo_predictions CSVs, etc.
 output/
 Model Output/
-*.png
 *.json
 demo_predictions_*.csv
 oof_predictions_*.csv
-roc_by_fold_*.png
-pr_by_fold_*.png
 calibration_*.png
 confusion_*.png
 
