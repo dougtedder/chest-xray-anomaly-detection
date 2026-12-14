@@ -165,3 +165,7 @@ checkpoints*/       # per-fold model weights (gitignored)
 Project code: see [LICENSE]. The MIMIC-CXR-JPG data carries its own
 license (PhysioNet Credentialed Health Data License 1.5.0) — see
 [raw_data/LICENSE.txt](raw_data/LICENSE.txt) once you've downloaded the data.
+
+## Acknowledgments
+
+Developed as a project with Joseph Oduro-Gyan, who co-authored the project report and presentation. All code in this repository was written by Douglas Tedder.

@@ -206,7 +206,7 @@ def main():
     # Build jpg_path (relative path under img_root)
     #    MIMIC-CXR-JPG convention:
     #       files/p10/p10001234/s12345678_1.jpg
-    #    We'll generate:
+    #    Will generate:
     #       p{first_two_digits_of_subject_id}/p{subject_id}/s{study_id}/{filename}
     #
     #    NOTE: this is RELATIVE. Training code will do cfg.img_root + jpg_path.

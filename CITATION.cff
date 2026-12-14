@@ -1,0 +1,192 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below. Please also cite the MIMIC-CXR-JPG, MIMIC-CXR and PhysioNet references listed under 'references'."
+type: software
+title: "Chest X-Ray Anomaly Classifier (ResNet-50, MIMIC-CXR-JPG)"
+abstract: >-
+  ResNet-50 transfer-learning classifier that detects the presence of any
+  finding (anomaly vs. no finding) in frontal chest X-rays from
+  MIMIC-CXR-JPG v2.1.0, trained with patient-grouped stratified 5-fold
+  cross-validation and mixed-precision PyTorch.
+authors:
+  - family-names: Tedder
+    given-names: Douglas R.
+    affiliation: "Northeastern University, The Roux Institute"
+    affiliation: "Northeastern University, The Roux Institute"
+repository-code: "https://github.com/dougtedder/chest-xray-anomaly-detection"
+license: MIT
+version: 1.0.0
+date-released: 2026-12-13
+keywords:
+  - deep learning
+  - medical imaging
+  - chest X-ray
+  - ResNet-50
+  - PyTorch
+  - MIMIC-CXR
+references:
+  - type: data
+    title: "MIMIC-CXR-JPG: Chest radiographs with structured labels"
+    version: 2.1.0
+    year: 2024
+    publisher:
+      name: PhysioNet
+    doi: 10.13026/jsn5-t979
+    authors:
+      - family-names: Johnson
+        given-names: A.
+      - family-names: Lungren
+        given-names: M. P.
+      - family-names: Peng
+        given-names: Y.
+      - family-names: Lu
+        given-names: Z.
+      - family-names: Mark
+        given-names: R. G.
+      - family-names: Berkowitz
+        given-names: S. J.
+      - family-names: Horng
+        given-names: S.
+  - type: data
+    title: "MIMIC-CXR database"
+    version: 2.0.0
+    year: 2019
+    publisher:
+      name: PhysioNet
+    doi: 10.13026/C2JT1Q
+    authors:
+      - family-names: Johnson
+        given-names: A.
+      - family-names: Pollard
+        given-names: T.
+      - family-names: Mark
+        given-names: R.
+      - family-names: Berkowitz
+        given-names: S.
+      - family-names: Horng
+        given-names: S.
+  - type: article
+    title: "MIMIC-CXR-JPG, a large publicly available database of labeled chest radiographs"
+    year: 2019
+    journal: arXiv
+    doi: 10.48550/arXiv.1901.07042
+    authors:
+      - family-names: Johnson
+        given-names: A. E. W.
+      - family-names: Pollard
+        given-names: T. J.
+      - family-names: Greenbaum
+        given-names: N. R.
+      - family-names: Lungren
+        given-names: M. P.
+      - family-names: Deng
+        given-names: C.-Y.
+      - family-names: Peng
+        given-names: Y.
+      - family-names: Lu
+        given-names: Z.
+      - family-names: Mark
+        given-names: R. G.
+      - family-names: Berkowitz
+        given-names: S. J.
+      - family-names: Horng
+        given-names: S.
+  - type: article
+    title: "PhysioBank, PhysioToolkit, and PhysioNet: Components of a new research resource for complex physiologic signals"
+    year: 2000
+    journal: Circulation
+    volume: 101
+    issue: "23"
+    start: e215
+    end: e220
+    doi: 10.1161/01.CIR.101.23.e215
+    authors:
+      - family-names: Goldberger
+        given-names: A. L.
+      - family-names: Amaral
+        given-names: L. A. N.
+      - family-names: Glass
+        given-names: L.
+      - family-names: Hausdorff
+        given-names: J. M.
+      - family-names: Ivanov
+        given-names: P. C.
+      - family-names: Mark
+        given-names: R. G.
+      - family-names: Mietus
+        given-names: J. E.
+      - family-names: Moody
+        given-names: G. B.
+      - family-names: Peng
+        given-names: C.-K.
+      - family-names: Stanley
+        given-names: H. E.
+  - type: conference-paper
+    title: "CheXpert: A large chest radiograph dataset with uncertainty labels and expert comparison"
+    year: 2019
+    collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence"
+    volume: 33
+    start: 590
+    end: 597
+    doi: 10.1609/aaai.v33i01.3301590
+    authors:
+      - family-names: Irvin
+        given-names: J.
+      - family-names: Rajpurkar
+        given-names: P.
+      - family-names: Ko
+        given-names: M.
+      - family-names: Yu
+        given-names: Y.
+      - family-names: Ciurea-Ilcus
+        given-names: S.
+      - family-names: Chute
+        given-names: C.
+      - family-names: Marklund
+        given-names: H.
+      - family-names: Haghgoo
+        given-names: B.
+      - family-names: Ball
+        given-names: R.
+      - family-names: Shpanskaya
+        given-names: K.
+      - family-names: Seekins
+        given-names: J.
+      - family-names: Mong
+        given-names: D. A.
+      - family-names: Halabi
+        given-names: S. S.
+      - family-names: Sandberg
+        given-names: J. K.
+      - family-names: Jones
+        given-names: R.
+      - family-names: Larson
+        given-names: D. B.
+      - family-names: Langlotz
+        given-names: C. P.
+      - family-names: Patel
+        given-names: B. N.
+      - family-names: Lungren
+        given-names: M. P.
+      - family-names: Ng
+        given-names: A. Y.
+  - type: article
+    title: "NegBio: A high-performance tool for negation and uncertainty detection in radiology reports"
+    year: 2018
+    journal: "AMIA Summits on Translational Science Proceedings"
+    volume: 2018
+    start: 188
+    end: 196
+    url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5961822/"
+    authors:
+      - family-names: Peng
+        given-names: Y.
+      - family-names: Wang
+        given-names: X.
+      - family-names: Lu
+        given-names: L.
+      - family-names: Bagheri
+        given-names: M.
+      - family-names: Summers
+        given-names: R. M.
+      - family-names: Lu
+        given-names: Z.
